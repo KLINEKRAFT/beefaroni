@@ -1,0 +1,1226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Beefaroni Body Wash® — The Hearty Body Wash from Chef Boyardee®</title>
+<meta name="description" content="The new, hearty body wash from Chef Boyardee®. Now in a squeezable bottle. Not edible. Seriously, don't eat it." />
+
+<!-- Favicon -->
+<link rel="icon" type="image/png" href="images/logo-beefaroni-wash.png" />
+
+<!-- Open Graph -->
+<meta property="og:title" content="Beefaroni Body Wash® — Wake Up. Smell the Pasta." />
+<meta property="og:description" content="The new, hearty body wash from Chef Boyardee®. Not edible. Seriously, don't eat it." />
+<meta property="og:image" content="images/hero-bottle.jpg" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary_large_image" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,800;1,9..144,400&family=Inter+Tight:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --cb-red: #C8102E;
+    --cb-red-deep: #9A0A21;
+    --cb-cream: #FFF4D9;
+    --cb-cream-warm: #F8E9C4;
+    --cb-green: #1B5E20;
+    --cb-green-light: #2E7D32;
+    --cb-tomato: #E63946;
+    --cb-sauce: #D54A1C;
+    --cb-gold: #F4B942;
+    --cb-ink: #1A0F0A;
+    --cb-paper: #FAF4E6;
+    --cb-shadow: 0 10px 30px rgba(154, 10, 33, 0.18);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Inter Tight', sans-serif;
+    background: var(--cb-paper);
+    color: var(--cb-ink);
+    overflow-x: hidden;
+    line-height: 1.5;
+  }
+
+  img { display: block; max-width: 100%; height: auto; }
+
+  /* ---------- ANNOUNCEMENT BAR ---------- */
+  .announce {
+    background: var(--cb-ink);
+    color: var(--cb-cream);
+    text-align: center;
+    font-size: 0.78rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    padding: 0.55rem 1rem;
+    font-weight: 600;
+    position: relative;
+    overflow: hidden;
+  }
+  .announce-track {
+    display: inline-flex;
+    gap: 3rem;
+    white-space: nowrap;
+    animation: marquee 28s linear infinite;
+  }
+  .announce-track span::before {
+    content: "★";
+    color: var(--cb-gold);
+    margin-right: 0.6rem;
+  }
+  @keyframes marquee {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+  }
+
+  /* ---------- NAVIGATION ---------- */
+  nav {
+    background: var(--cb-cream);
+    border-bottom: 3px solid var(--cb-red);
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 0 var(--cb-red-deep), 0 6px 12px rgba(0,0,0,0.08);
+  }
+
+  .logo {
+    font-family: 'Alfa Slab One', serif;
+    font-size: 1.4rem;
+    color: var(--cb-red);
+    text-decoration: none;
+    letter-spacing: -0.01em;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+  .logo-mark {
+    width: 38px;
+    height: 38px;
+    background: var(--cb-green);
+    color: var(--cb-cream);
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-size: 1.2rem;
+    border: 2px solid var(--cb-cream);
+    box-shadow: 0 0 0 2px var(--cb-green);
+  }
+
+  .nav-links { display: flex; gap: 2rem; }
+  .nav-links a {
+    color: var(--cb-ink);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.92rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    transition: color 0.2s;
+    position: relative;
+  }
+  .nav-links a:hover { color: var(--cb-red); }
+  .nav-links a::after {
+    content: '';
+    position: absolute;
+    bottom: -6px; left: 0;
+    width: 0; height: 2px;
+    background: var(--cb-red);
+    transition: width 0.3s;
+  }
+  .nav-links a:hover::after { width: 100%; }
+
+  .nav-cta {
+    background: var(--cb-red);
+    color: var(--cb-cream);
+    padding: 0.6rem 1.3rem;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 0.85rem;
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    transition: all 0.2s;
+    border: 2px solid var(--cb-red);
+  }
+  .nav-cta:hover { background: var(--cb-cream); color: var(--cb-red); }
+
+  /* ---------- HERO ---------- */
+  .hero {
+    position: relative;
+    background:
+      radial-gradient(ellipse at 70% 30%, rgba(244, 185, 66, 0.18), transparent 60%),
+      linear-gradient(135deg, var(--cb-cream) 0%, var(--cb-cream-warm) 100%);
+    padding: 5rem 2rem 6rem;
+    overflow: hidden;
+    border-bottom: 6px solid var(--cb-red);
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image:
+      radial-gradient(circle at 10% 20%, var(--cb-tomato) 2px, transparent 3px),
+      radial-gradient(circle at 80% 70%, var(--cb-gold) 1.5px, transparent 2.5px),
+      radial-gradient(circle at 30% 80%, var(--cb-tomato) 1.5px, transparent 2.5px),
+      radial-gradient(circle at 90% 10%, var(--cb-gold) 1px, transparent 2px);
+    background-size: 200px 200px, 250px 250px, 180px 180px, 220px 220px;
+    opacity: 0.15;
+    pointer-events: none;
+  }
+
+  .hero-grid {
+    max-width: 1280px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    gap: 3rem;
+    align-items: center;
+    position: relative;
+  }
+
+  .hero-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    background: var(--cb-green);
+    color: var(--cb-cream);
+    padding: 0.4rem 0.9rem;
+    border-radius: 999px;
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.16em;
+    margin-bottom: 1.5rem;
+  }
+  .hero-eyebrow::before {
+    content: '';
+    width: 8px; height: 8px;
+    background: var(--cb-gold);
+    border-radius: 50%;
+    animation: pulse 2s infinite;
+  }
+  @keyframes pulse {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.5; transform: scale(1.4); }
+  }
+
+  .hero h1 {
+    font-family: 'Alfa Slab One', serif;
+    font-size: clamp(2.8rem, 6vw, 5.2rem);
+    line-height: 0.95;
+    color: var(--cb-red-deep);
+    margin-bottom: 1.2rem;
+    letter-spacing: -0.02em;
+  }
+  .hero h1 .smell {
+    display: block;
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-weight: 400;
+    color: var(--cb-ink);
+    font-size: 0.55em;
+    letter-spacing: -0.01em;
+  }
+
+  .hero-sub {
+    font-family: 'Fraunces', serif;
+    font-size: 1.2rem;
+    color: var(--cb-ink);
+    max-width: 480px;
+    margin-bottom: 2rem;
+    opacity: 0.85;
+  }
+
+  .hero-ctas { display: flex; gap: 1rem; flex-wrap: wrap; margin-bottom: 2rem; }
+  .btn {
+    padding: 1rem 2rem;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 0.95rem;
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    transition: all 0.2s;
+    border: 2px solid var(--cb-red);
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    cursor: pointer;
+  }
+  .btn-primary { background: var(--cb-red); color: var(--cb-cream); }
+  .btn-primary:hover { background: var(--cb-red-deep); transform: translateY(-2px); box-shadow: var(--cb-shadow); }
+  .btn-ghost { background: transparent; color: var(--cb-red); }
+  .btn-ghost:hover { background: var(--cb-red); color: var(--cb-cream); }
+
+  .hero-meta {
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+    font-size: 0.85rem;
+    color: var(--cb-ink);
+  }
+  .hero-meta-item { display: flex; align-items: center; gap: 0.5rem; }
+  .stars { color: var(--cb-gold); letter-spacing: 0.1em; }
+
+  .hero-product {
+    position: relative;
+    text-align: center;
+  }
+  .hero-product img {
+    max-height: 580px;
+    margin: 0 auto;
+    filter: drop-shadow(0 30px 60px rgba(154, 10, 33, 0.35));
+    animation: float 6s ease-in-out infinite;
+  }
+  @keyframes float {
+    0%, 100% { transform: translateY(0) rotate(-2deg); }
+    50% { transform: translateY(-15px) rotate(2deg); }
+  }
+
+  .price-badge {
+    position: absolute;
+    top: 0; right: 5%;
+    background: var(--cb-gold);
+    color: var(--cb-ink);
+    width: 130px; height: 130px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-family: 'Alfa Slab One', serif;
+    text-align: center;
+    line-height: 1;
+    transform: rotate(-12deg);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    border: 4px dashed var(--cb-red);
+    animation: wobble 4s ease-in-out infinite;
+  }
+  @keyframes wobble {
+    0%, 100% { transform: rotate(-12deg); }
+    50% { transform: rotate(-18deg) scale(1.05); }
+  }
+  .price-badge small {
+    font-family: 'Inter Tight', sans-serif;
+    font-size: 0.65rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    display: block;
+  }
+  .price-badge .num { font-size: 2.2rem; }
+  .price-badge .tiny { font-size: 0.7rem; opacity: 0.8; display: block; margin-top: 0.2rem; }
+
+  /* ---------- WARNING STRIP ---------- */
+  .warning-strip {
+    background: var(--cb-ink);
+    color: var(--cb-cream);
+    padding: 1rem 2rem;
+    text-align: center;
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-size: 1.1rem;
+    border-top: 2px dashed var(--cb-gold);
+    border-bottom: 2px dashed var(--cb-gold);
+  }
+  .warning-strip strong { color: var(--cb-gold); font-style: normal; font-family: 'Alfa Slab One', serif; }
+
+  /* ---------- SECTION HEADER ---------- */
+  section { padding: 5rem 2rem; }
+  .section-inner { max-width: 1280px; margin: 0 auto; }
+  .section-label {
+    display: inline-block;
+    color: var(--cb-red);
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    border-left: 3px solid var(--cb-red);
+    padding-left: 0.8rem;
+  }
+  .section-title {
+    font-family: 'Alfa Slab One', serif;
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    line-height: 1;
+    color: var(--cb-ink);
+    margin-bottom: 1rem;
+    letter-spacing: -0.02em;
+  }
+  .section-title em {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-weight: 400;
+    color: var(--cb-red);
+  }
+
+  /* ---------- AS SEEN ON ---------- */
+  .as-seen {
+    background: var(--cb-cream);
+    padding: 2.5rem 2rem;
+    border-bottom: 1px solid rgba(0,0,0,0.06);
+  }
+  .as-seen-inner {
+    max-width: 1280px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  .as-seen-label {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-size: 1rem;
+    color: var(--cb-ink);
+    opacity: 0.6;
+  }
+  .as-seen-logos {
+    display: flex;
+    gap: 2.5rem;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .as-seen-logo {
+    font-family: 'Alfa Slab One', serif;
+    color: var(--cb-ink);
+    opacity: 0.55;
+    font-size: 1.3rem;
+    letter-spacing: -0.01em;
+    transition: opacity 0.2s;
+  }
+  .as-seen-logo:hover { opacity: 1; }
+  .as-seen-logo.condensed { font-family: 'Inter Tight', sans-serif; font-weight: 900; font-style: italic; letter-spacing: -0.03em; }
+
+  /* ---------- FEATURES ---------- */
+  .features { background: var(--cb-paper); }
+  .features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    margin-top: 3rem;
+  }
+  .feature-card {
+    background: var(--cb-cream);
+    padding: 2.5rem 2rem;
+    border-radius: 4px;
+    border: 2px solid var(--cb-ink);
+    box-shadow: 6px 6px 0 var(--cb-red);
+    transition: transform 0.2s;
+  }
+  .feature-card:hover { transform: translate(-3px, -3px); box-shadow: 9px 9px 0 var(--cb-red); }
+  .feature-icon {
+    font-family: 'Alfa Slab One', serif;
+    color: var(--cb-red);
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    display: block;
+  }
+  .feature-card h3 {
+    font-family: 'Alfa Slab One', serif;
+    font-size: 1.3rem;
+    margin-bottom: 0.8rem;
+    color: var(--cb-ink);
+  }
+  .feature-card p { color: var(--cb-ink); opacity: 0.8; font-size: 0.95rem; }
+
+  /* ---------- BIG SHOWCASE (split image) ---------- */
+  .showcase {
+    background: var(--cb-ink);
+    color: var(--cb-cream);
+    padding: 0;
+    border-top: 6px solid var(--cb-red);
+    border-bottom: 6px solid var(--cb-red);
+  }
+  .showcase-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 600px;
+  }
+  .showcase-content {
+    padding: 5rem 4rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .showcase-content .section-label { color: var(--cb-gold); border-color: var(--cb-gold); }
+  .showcase-content h2 {
+    font-family: 'Alfa Slab One', serif;
+    font-size: clamp(2.2rem, 4vw, 3.6rem);
+    line-height: 1;
+    margin-bottom: 1.5rem;
+  }
+  .showcase-content h2 em {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-weight: 400;
+    color: var(--cb-gold);
+  }
+  .showcase-content p {
+    font-family: 'Fraunces', serif;
+    font-size: 1.15rem;
+    line-height: 1.6;
+    opacity: 0.9;
+    margin-bottom: 2rem;
+  }
+  .showcase-image {
+    background-size: cover;
+    background-position: center;
+    position: relative;
+  }
+  .showcase-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin-top: 1rem;
+  }
+  .stat-num {
+    font-family: 'Alfa Slab One', serif;
+    font-size: 2.4rem;
+    color: var(--cb-gold);
+    line-height: 1;
+  }
+  .stat-label {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    opacity: 0.7;
+    margin-top: 0.4rem;
+  }
+
+  /* ---------- PARTNERSHIPS (NASCAR / FITNESS) ---------- */
+  .partnerships { background: var(--cb-cream); }
+  .partner-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin-top: 3rem;
+  }
+  .partner-card {
+    background: var(--cb-paper);
+    border: 2px solid var(--cb-ink);
+    overflow: hidden;
+    position: relative;
+    transition: transform 0.3s;
+  }
+  .partner-card:hover { transform: translateY(-6px); }
+  .partner-card img { width: 100%; height: 320px; object-fit: cover; }
+  .partner-body { padding: 2rem; }
+  .partner-tag {
+    background: var(--cb-red);
+    color: var(--cb-cream);
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    padding: 0.3rem 0.7rem;
+    display: inline-block;
+    margin-bottom: 1rem;
+  }
+  .partner-card h3 {
+    font-family: 'Alfa Slab One', serif;
+    font-size: 1.5rem;
+    margin-bottom: 0.7rem;
+    color: var(--cb-ink);
+    line-height: 1.05;
+  }
+  .partner-card p { color: var(--cb-ink); opacity: 0.8; font-size: 0.95rem; }
+
+  /* ---------- TIKTOK / SOCIAL ---------- */
+  .social-section { background: var(--cb-paper); }
+  .social-intro {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: end;
+    margin-bottom: 3rem;
+  }
+  .social-quote {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-size: 1.4rem;
+    line-height: 1.4;
+    color: var(--cb-ink);
+    position: relative;
+    padding-left: 2rem;
+    border-left: 3px solid var(--cb-red);
+  }
+  .social-quote-attr {
+    margin-top: 1rem;
+    font-style: normal;
+    font-family: 'Inter Tight', sans-serif;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--cb-red);
+    font-weight: 700;
+  }
+  .social-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+  }
+  .social-tile {
+    aspect-ratio: 9/16;
+    overflow: hidden;
+    border: 2px solid var(--cb-ink);
+    position: relative;
+    transition: transform 0.2s;
+  }
+  .social-tile:hover { transform: scale(1.02); }
+  .social-tile img { width: 100%; height: 100%; object-fit: cover; }
+  .social-tile.wide { aspect-ratio: 4/5; }
+
+  /* ---------- TESTIMONIALS ---------- */
+  .testimonials { background: var(--cb-ink); color: var(--cb-cream); }
+  .testimonials .section-label { color: var(--cb-gold); border-color: var(--cb-gold); }
+  .test-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    margin-top: 3rem;
+  }
+  .test-card {
+    background: rgba(255, 244, 217, 0.06);
+    border: 1px solid rgba(255, 244, 217, 0.15);
+    padding: 2rem;
+    border-radius: 4px;
+    backdrop-filter: blur(10px);
+  }
+  .test-stars { color: var(--cb-gold); margin-bottom: 1rem; letter-spacing: 0.1em; }
+  .test-quote {
+    font-family: 'Fraunces', serif;
+    font-size: 1.05rem;
+    line-height: 1.5;
+    margin-bottom: 1.5rem;
+    font-style: italic;
+  }
+  .test-author {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    font-size: 0.85rem;
+  }
+  .test-avatar {
+    width: 36px; height: 36px;
+    border-radius: 50%;
+    background: var(--cb-red);
+    display: grid;
+    place-items: center;
+    font-family: 'Alfa Slab One', serif;
+    color: var(--cb-cream);
+    font-size: 0.85rem;
+  }
+  .test-name { font-weight: 600; }
+  .test-handle { opacity: 0.6; font-size: 0.8rem; }
+
+  /* ---------- CYBERTRUCK / FLEET ---------- */
+  .fleet {
+    background:
+      linear-gradient(180deg, var(--cb-paper) 0%, var(--cb-cream) 100%);
+    padding: 5rem 2rem;
+    position: relative;
+    overflow: hidden;
+  }
+  .fleet-grid {
+    max-width: 1280px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1.4fr;
+    gap: 3rem;
+    align-items: center;
+  }
+  .fleet img {
+    border: 3px solid var(--cb-ink);
+    box-shadow: 12px 12px 0 var(--cb-red);
+  }
+  .fleet h2 {
+    font-family: 'Alfa Slab One', serif;
+    font-size: clamp(2rem, 4vw, 3rem);
+    line-height: 1;
+    margin-bottom: 1.2rem;
+  }
+  .fleet h2 em { font-family: 'Fraunces', serif; font-style: italic; font-weight: 400; color: var(--cb-red); }
+  .fleet p { font-family: 'Fraunces', serif; font-size: 1.1rem; line-height: 1.6; margin-bottom: 1.5rem; }
+  .fleet-route {
+    margin-top: 2rem;
+    border-top: 2px dashed var(--cb-ink);
+    padding-top: 1.5rem;
+  }
+  .fleet-route-title {
+    font-family: 'Alfa Slab One', serif;
+    font-size: 0.95rem;
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+  }
+  .fleet-cities {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+  .fleet-city {
+    background: var(--cb-ink);
+    color: var(--cb-cream);
+    padding: 0.3rem 0.8rem;
+    font-size: 0.78rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+  }
+  .fleet-city.upcoming { background: transparent; color: var(--cb-ink); border: 1px dashed var(--cb-ink); }
+
+  /* ---------- FAQ ---------- */
+  .faq { background: var(--cb-cream); }
+  .faq-list { max-width: 800px; margin: 3rem auto 0; }
+  .faq-item {
+    border-bottom: 2px solid var(--cb-ink);
+    padding: 1.5rem 0;
+  }
+  .faq-q {
+    font-family: 'Alfa Slab One', serif;
+    font-size: 1.2rem;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--cb-ink);
+    gap: 1rem;
+  }
+  .faq-q::after {
+    content: '+';
+    font-family: 'Fraunces', serif;
+    color: var(--cb-red);
+    font-size: 2rem;
+    line-height: 1;
+    transition: transform 0.3s;
+  }
+  .faq-item.open .faq-q::after { transform: rotate(45deg); }
+  .faq-a {
+    font-family: 'Fraunces', serif;
+    font-size: 1.05rem;
+    line-height: 1.6;
+    color: var(--cb-ink);
+    opacity: 0.85;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s, padding 0.3s;
+  }
+  .faq-item.open .faq-a { max-height: 300px; padding-top: 1rem; }
+
+  /* ---------- BIG CTA ---------- */
+  .big-cta {
+    background: var(--cb-red);
+    color: var(--cb-cream);
+    text-align: center;
+    padding: 6rem 2rem;
+    position: relative;
+    overflow: hidden;
+  }
+  .big-cta::before, .big-cta::after {
+    content: '🍅';
+    position: absolute;
+    font-size: 8rem;
+    opacity: 0.08;
+  }
+  .big-cta::before { top: 10%; left: 5%; transform: rotate(-15deg); }
+  .big-cta::after { bottom: 10%; right: 5%; transform: rotate(20deg); }
+  .big-cta h2 {
+    font-family: 'Alfa Slab One', serif;
+    font-size: clamp(2.5rem, 6vw, 5rem);
+    line-height: 0.95;
+    margin-bottom: 1.5rem;
+    position: relative;
+  }
+  .big-cta h2 em { font-family: 'Fraunces', serif; font-style: italic; font-weight: 400; color: var(--cb-gold); }
+  .big-cta p {
+    font-family: 'Fraunces', serif;
+    font-size: 1.3rem;
+    max-width: 600px;
+    margin: 0 auto 2.5rem;
+    opacity: 0.95;
+    position: relative;
+  }
+  .big-cta .btn { background: var(--cb-cream); color: var(--cb-red-deep); border-color: var(--cb-cream); position: relative; }
+  .big-cta .btn:hover { background: var(--cb-gold); color: var(--cb-ink); border-color: var(--cb-gold); }
+
+  /* ---------- FOOTER ---------- */
+  footer {
+    background: var(--cb-ink);
+    color: var(--cb-cream);
+    padding: 4rem 2rem 2rem;
+  }
+  .footer-grid {
+    max-width: 1280px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 3rem;
+    margin-bottom: 3rem;
+  }
+  .footer-brand .logo { color: var(--cb-cream); margin-bottom: 1rem; }
+  .footer-brand p { font-family: 'Fraunces', serif; font-style: italic; opacity: 0.7; max-width: 320px; font-size: 0.95rem; }
+  .footer-col h4 {
+    font-family: 'Alfa Slab One', serif;
+    font-size: 0.9rem;
+    margin-bottom: 1.2rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--cb-gold);
+  }
+  .footer-col a {
+    display: block;
+    color: var(--cb-cream);
+    text-decoration: none;
+    margin-bottom: 0.7rem;
+    font-size: 0.9rem;
+    opacity: 0.8;
+    transition: opacity 0.2s;
+  }
+  .footer-col a:hover { opacity: 1; color: var(--cb-gold); }
+
+  .legal-fine {
+    border-top: 1px solid rgba(255, 244, 217, 0.15);
+    padding-top: 2rem;
+    text-align: center;
+    font-size: 0.75rem;
+    line-height: 1.7;
+    opacity: 0.55;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  .legal-fine strong { color: var(--cb-gold); }
+
+  /* Lifestyle section responsiveness */
+  .lifestyle-grid { display: grid; grid-template-columns: 1fr 1fr; min-height: 500px; align-items: center; }
+  .lifestyle-grid > img { width: 100%; height: 100%; object-fit: cover; min-height: 500px; }
+  .lifestyle-grid > div { padding: 4rem; max-width: 600px; margin-left: auto; }
+
+  /* ---------- RESPONSIVE ---------- */
+  @media (max-width: 900px) {
+    nav { padding: 1rem; flex-wrap: wrap; gap: 1rem; }
+    .nav-links { order: 3; width: 100%; justify-content: center; gap: 1rem; }
+    .hero-grid, .showcase-grid, .fleet-grid, .social-intro, .lifestyle-grid { grid-template-columns: 1fr; }
+    .lifestyle-grid > div { padding: 3rem 1.5rem; margin: 0; max-width: 100%; }
+    .lifestyle-grid > img { min-height: 350px; }
+    .features-grid, .test-grid, .partner-grid { grid-template-columns: 1fr; }
+    .social-grid { grid-template-columns: repeat(2, 1fr); }
+    .footer-grid { grid-template-columns: 1fr 1fr; gap: 2rem; }
+    .showcase-content { padding: 3rem 2rem; }
+    .showcase-image { min-height: 400px; }
+    .price-badge { width: 100px; height: 100px; }
+    .price-badge .num { font-size: 1.6rem; }
+    section { padding: 4rem 1.5rem; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ANNOUNCEMENT BAR -->
+<div class="announce">
+  <div class="announce-track">
+    <span>NOW SHIPPING NATIONWIDE</span>
+    <span>OFFICIAL BODY WASH OF NASCAR®</span>
+    <span>FREE SHIPPING OVER $35</span>
+    <span>NEW: PEPPERONI &amp; ZITI EDITION</span>
+    <span>NOW SHIPPING NATIONWIDE</span>
+    <span>OFFICIAL BODY WASH OF NASCAR®</span>
+    <span>FREE SHIPPING OVER $35</span>
+    <span>NEW: PEPPERONI &amp; ZITI EDITION</span>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="logo">
+    <span class="logo-mark">B</span>
+    BEEFARONI<sup style="font-size: 0.5em; vertical-align: super;">®</sup>
+  </a>
+  <div class="nav-links">
+    <a href="#product">The Wash</a>
+    <a href="#fleet">The Truck</a>
+    <a href="#nascar">NASCAR</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#faq">FAQ</a>
+  </div>
+  <a href="#shop" class="nav-cta">Shop Now</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-grid">
+    <div class="hero-copy">
+      <div class="hero-eyebrow">New &middot; In a Squeezable Bottle</div>
+      <h1>
+        Wake Up.<br>
+        Smell the Pasta.
+        <span class="smell">The hearty body wash from Chef Boyardee®.</span>
+      </h1>
+      <p class="hero-sub">A full-bodied, tomato-forward shower experience infused with the irresistible essence of pasta, beef, and that one specific spice nobody can place. Now in a squeezable 16 fl oz bottle.</p>
+      <div class="hero-ctas">
+        <a href="#shop" class="btn btn-primary">Add to Cart — $11.99</a>
+        <a href="#fleet" class="btn btn-ghost">Find the Truck</a>
+      </div>
+      <div class="hero-meta">
+        <div class="hero-meta-item">
+          <span class="stars">★★★★★</span>
+          <span>4.8 (2,341 reviews)</span>
+        </div>
+        <div class="hero-meta-item">⚡ Ships in 24 hrs</div>
+      </div>
+    </div>
+    <div class="hero-product">
+      <img src="images/hero-bottle.jpg" alt="Chef Boyardee Beefaroni Body Wash bottle" />
+      <div class="price-badge">
+        <div>
+          <small>NEW</small>
+          <div class="num">$11<sup style="font-size: 0.5em;">99</sup></div>
+          <small class="tiny">16 fl oz</small>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WARNING -->
+<div class="warning-strip">
+  Get yours at fine retailers (or in the canned food aisle). <strong>NOT EDIBLE.</strong> Seriously, don't eat it.
+</div>
+
+<!-- AS SEEN ON -->
+<section class="as-seen">
+  <div class="as-seen-inner">
+    <span class="as-seen-label">As featured on</span>
+    <div class="as-seen-logos">
+      <span class="as-seen-logo condensed">TODAY</span>
+      <span class="as-seen-logo">Vogue</span>
+      <span class="as-seen-logo condensed">Forbes</span>
+      <span class="as-seen-logo">Allure</span>
+      <span class="as-seen-logo condensed">GQ</span>
+      <span class="as-seen-logo">TikTok</span>
+      <span class="as-seen-logo condensed">FOOD &amp; WINE</span>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features" id="product">
+  <div class="section-inner">
+    <span class="section-label">Why Beefaroni</span>
+    <h2 class="section-title">The lather you love. <em>Cleaning up the classics.</em></h2>
+    <p style="max-width: 600px; font-family: 'Fraunces', serif; font-size: 1.15rem; opacity: 0.85;">Infused with the irresistible essence of tomatoes, pasta, and spices — Beefaroni Body Wash brings the comfort of the can into your daily shower routine.</p>
+
+    <div class="features-grid">
+      <div class="feature-card">
+        <span class="feature-icon">01</span>
+        <h3>Tomato-Forward Lather</h3>
+        <p>A bold, savory wash with notes of slow-simmered tomato, oregano, and a whisper of something that may or may not be beef.</p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-icon">02</span>
+        <h3>Squeezable Bottle</h3>
+        <p>16 fl oz of pasta-infused gel in our patented flip-top dispenser. Just upend, squeeze, and lather. (Do not invert over food.)</p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-icon">03</span>
+        <h3>Pasta-Particle™ Technology</h3>
+        <p>Visible inclusions of macaroni-adjacent texturizers exfoliate gently. Not actual pasta. Probably.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LIFESTYLE MOMENT -->
+<section style="background: var(--cb-cream); padding: 0;">
+  <div class="lifestyle-grid">
+    <div>
+      <span class="section-label">A Moment Together</span>
+      <h2 style="font-family: 'Alfa Slab One', serif; font-size: clamp(1.8rem, 3.5vw, 2.8rem); line-height: 1; margin-bottom: 1.2rem; color: var(--cb-ink);">For the couple that <em style="font-family: 'Fraunces', serif; font-style: italic; font-weight: 400; color: var(--cb-red);">simmers together.</em></h2>
+      <p style="font-family: 'Fraunces', serif; font-size: 1.15rem; line-height: 1.55; opacity: 0.85;">Whether it's date night, Sunday morning, or "we just got home from Costco and we're tired" — Beefaroni Body Wash turns any shower into a shared sensory experience. The kind of moment your therapist asks if you have enough of.</p>
+    </div>
+    <img src="images/lifestyle-couple-robes.jpg" alt="Couple in robes with Beefaroni Body Wash" />
+  </div>
+</section>
+
+<!-- SHOWCASE: ARTISANAL BATH -->
+<section class="showcase">
+  <div class="showcase-grid">
+    <div class="showcase-content">
+      <span class="section-label">Artisanal Bath Collection</span>
+      <h2>A new kind of <em>savory sauce</em> for your skin.</h2>
+      <p>The Beefaroni Body Wash is the flagship release from the Chef Boyardee® Artisanal Bath Collection — a category-defining line of pantry-inspired personal care, formulated for adults who refuse to grow up about it.</p>
+      <div class="showcase-stats">
+        <div>
+          <div class="stat-num">16</div>
+          <div class="stat-label">Fluid Ounces</div>
+        </div>
+        <div>
+          <div class="stat-num">9</div>
+          <div class="stat-label">Pasta-Inspired Notes</div>
+        </div>
+        <div>
+          <div class="stat-num">0</div>
+          <div class="stat-label">Recommended Daily Servings</div>
+        </div>
+      </div>
+    </div>
+    <div class="showcase-image" style="background-image: url('images/showcase-artisanal.jpg');"></div>
+  </div>
+</section>
+
+<!-- BILLBOARD MOMENT -->
+<section style="padding: 0; background: var(--cb-paper);">
+  <div style="max-width: 1400px; margin: 0 auto; padding: 4rem 2rem 2rem;">
+    <div style="display: grid; grid-template-columns: 1fr; gap: 1rem;">
+      <div style="text-align: center; margin-bottom: 1rem;">
+        <span class="section-label" style="margin: 0 auto;">Out of Home · Q2 2026</span>
+        <h2 class="section-title" style="margin-top: 0.5rem;">Hard to miss.</h2>
+      </div>
+      <img src="images/billboard-highway.jpg" alt="Beefaroni Body Wash highway billboard" style="width: 100%; border: 3px solid var(--cb-ink); box-shadow: 0 20px 40px rgba(0,0,0,0.15);" />
+    </div>
+  </div>
+</section>
+
+<!-- PARTNERSHIPS -->
+<section class="partnerships" id="nascar">
+  <div class="section-inner">
+    <span class="section-label">Official Partnerships</span>
+    <h2 class="section-title">Where you'll find us <em>this season.</em></h2>
+
+    <div class="partner-grid">
+      <div class="partner-card">
+        <img src="images/partner-nascar-pit.jpg" alt="Chef Boyardee NASCAR sponsorship" />
+        <div class="partner-body">
+          <span class="partner-tag">Official Body Wash Sponsor</span>
+          <h3>Beefaroni × NASCAR®</h3>
+          <p>Catch the #99 Beefaroni-liveried car at the Daytona 500, Bristol Night Race, and Homestead-Miami. Wash away the grime. Powered by Beefaroni.</p>
+        </div>
+      </div>
+      <div class="partner-card">
+        <img src="images/partner-bikini-fitness.jpg" alt="Annual Bikini Fitness Championship presenting sponsor" />
+        <div class="partner-body">
+          <span class="partner-tag">Presenting Sponsor</span>
+          <h3>Annual Bikini Fitness Championship</h3>
+          <p>For that post-workout glow. Beefaroni Body Wash is the official presenting sponsor of the 2026 Annual Bikini Fitness Championship — because the most-watched body deserves the best-smelling one.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FLEET / CYBERTRUCK -->
+<section class="fleet" id="fleet">
+  <div class="fleet-grid">
+    <img src="images/fleet-cybertruck.jpg" alt="Beefaroni Body Wash promotional Cybertruck" />
+    <div>
+      <span class="section-label">The Beefaroni Mobile</span>
+      <h2>It's a <em>truck.</em> Wrapped in <em>sauce.</em></h2>
+      <p>Our promotional fleet is touring the country this summer — handing out free samples, full bottles, and existential confusion at a stop near you.</p>
+      <p style="opacity: 0.75; font-size: 1rem;">Track it live on the app. Tag <strong>#BeefaroniMobile</strong> when you spot it for a chance to win a year's supply.</p>
+      <div class="fleet-route">
+        <div class="fleet-route-title">2026 Tour Dates</div>
+        <div class="fleet-cities">
+          <span class="fleet-city">Tulsa, OK</span>
+          <span class="fleet-city">Daytona Beach</span>
+          <span class="fleet-city">Bristol, TN</span>
+          <span class="fleet-city upcoming">Homestead, FL</span>
+          <span class="fleet-city upcoming">Charlotte, NC</span>
+          <span class="fleet-city upcoming">Indianapolis</span>
+          <span class="fleet-city upcoming">Chicago</span>
+          <span class="fleet-city upcoming">Los Angeles</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOCIAL / TIKTOK -->
+<section class="social-section" id="reviews">
+  <div class="section-inner">
+    <div class="social-intro">
+      <div>
+        <span class="section-label">As seen on the FYP</span>
+        <h2 class="section-title">TikTok is <em>obsessed.</em></h2>
+      </div>
+      <blockquote class="social-quote">
+        "I can't tell if this is genius or crazy. Either way I've bought three."
+        <div class="social-quote-attr">— @SaltySarah_Reviews · 1.2M views</div>
+      </blockquote>
+    </div>
+
+    <div class="social-grid">
+      <div class="social-tile"><img src="images/social-tile-influencer.jpg" alt="TikTok review" /></div>
+      <div class="social-tile"><img src="images/social-tile-saltysarah.jpg" alt="TikTok review" /></div>
+      <div class="social-tile"><img src="images/social-tile-bodywashbae.jpg" alt="TikTok review" /></div>
+      <div class="social-tile"><img src="images/social-tile-compilation.jpg" alt="TikTok review compilation" /></div>
+    </div>
+  </div>
+</section>
+
+<!-- DRIVER CINEMATIC BREAK -->
+<section style="padding: 0; position: relative; min-height: 500px; background-image: url('images/driver-cinematic.jpg'); background-size: cover; background-position: center; display: flex; align-items: center; justify-content: flex-end;">
+  <div style="position: absolute; inset: 0; background: linear-gradient(90deg, rgba(0,0,0,0.65) 0%, rgba(0,0,0,0.2) 50%, transparent 100%);"></div>
+  <div style="position: relative; max-width: 600px; padding: 4rem; color: var(--cb-cream); margin-left: 0; margin-right: auto;">
+    <span class="section-label" style="color: var(--cb-gold); border-color: var(--cb-gold);">Race Day Endorsed</span>
+    <h2 style="font-family: 'Alfa Slab One', serif; font-size: clamp(2rem, 4.5vw, 3.5rem); line-height: 0.95; margin-bottom: 1rem; color: var(--cb-cream);">Wash away the grime.</h2>
+    <p style="font-family: 'Fraunces', serif; font-size: 1.2rem; line-height: 1.5; opacity: 0.95;">There's the stuff that gets on you — and there's the stuff that gets <em>in</em> you. Beefaroni Body Wash handles the first kind. The second kind is what the can is for.</p>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+  <div class="section-inner">
+    <span class="section-label">Verified Reviews</span>
+    <h2 class="section-title" style="color: var(--cb-cream);">"I cannot believe I'm <em style="color: var(--cb-gold);">smelling like this.</em>"</h2>
+
+    <div class="test-grid">
+      <div class="test-card">
+        <div class="test-stars">★★★★★</div>
+        <p class="test-quote">"Showered with this before a date. My boyfriend said I smelled like comfort. He's Italian. He meant it."</p>
+        <div class="test-author">
+          <div class="test-avatar">J</div>
+          <div>
+            <div class="test-name">Jess M.</div>
+            <div class="test-handle">Verified Buyer · Brooklyn</div>
+          </div>
+        </div>
+      </div>
+      <div class="test-card">
+        <div class="test-stars">★★★★★</div>
+        <p class="test-quote">"It lathers. It cleans. It smells like a Wednesday dinner in 1997. I'm not going back to lavender."</p>
+        <div class="test-author">
+          <div class="test-avatar">D</div>
+          <div>
+            <div class="test-name">Derek S.</div>
+            <div class="test-handle">Verified Buyer · Tulsa</div>
+          </div>
+        </div>
+      </div>
+      <div class="test-card">
+        <div class="test-stars">★★★★☆</div>
+        <p class="test-quote">"My dog won't stop licking me. I knew the risks. I accept the consequences. Worth it."</p>
+        <div class="test-author">
+          <div class="test-avatar">M</div>
+          <div>
+            <div class="test-name">Mike T.</div>
+            <div class="test-handle">Verified Buyer · Indianapolis</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <div class="section-inner">
+    <span class="section-label">Frequently Asked</span>
+    <h2 class="section-title">We've heard <em>all of them.</em></h2>
+
+    <div class="faq-list">
+      <div class="faq-item">
+        <div class="faq-q">Is this real?</div>
+        <div class="faq-a">It's a real bottle of body wash. It contains body wash. It smells like Beefaroni. We don't know what other definition of "real" you're working with.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Can I eat it?</div>
+        <div class="faq-a">No. We've been very clear about this. The bottle, the billboard, the legal team — all in agreement. Do not eat the body wash.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Does it actually contain beef?</div>
+        <div class="faq-a">It contains beef-adjacent fragrance compounds derived from a proprietary blend of natural and artificial flavors that we are, frankly, a little hazy on. No animals were harmed. No animals were involved.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Is the can version (the one with food in it) also a body wash?</div>
+        <div class="faq-a">No. The can contains pasta. The bottle contains body wash. Please do not confuse them. This is the number one source of customer service emails we receive.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Will it attract bears?</div>
+        <div class="faq-a">Probably not, but we wouldn't shower with this immediately before a hike in Yellowstone. Use your judgment.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Is this a joke?</div>
+        <div class="faq-a">The product is real. Our commitment to it is sincere. Whether or not it's a joke is a question for you and your therapist.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BIG CTA -->
+<section class="big-cta" id="shop">
+  <h2>Smell the <em>Pasta.</em></h2>
+  <p>Free shipping on orders over $35. Ships in 24 hours. Returns accepted within 30 days, unopened. (We will know.)</p>
+  <a href="#" class="btn">Order Now — $11.99</a>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="#" class="logo">
+        <span class="logo-mark">B</span>
+        BEEFARONI
+      </a>
+      <p>A product of the Chef Boyardee® Artisanal Bath Collection. Crafted in small batches. Squeezed in large ones.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Shop</h4>
+      <a href="#">Beefaroni Original</a>
+      <a href="#">Ravioli Eau de Toilette</a>
+      <a href="#">Spaghetti-O Shampoo</a>
+      <a href="#">Gift Bundles</a>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <a href="#">About</a>
+      <a href="#">The Truck</a>
+      <a href="#">NASCAR Schedule</a>
+      <a href="#">Press</a>
+    </div>
+    <div class="footer-col">
+      <h4>Support</h4>
+      <a href="#">Shipping</a>
+      <a href="#">Returns</a>
+      <a href="#">FAQ</a>
+      <a href="#">Contact</a>
+    </div>
+  </div>
+  <div class="legal-fine">
+    <strong>Chef Boyardee®</strong> and <strong>Beefaroni®</strong> are registered trademarks. This site is a creative parody — Chef Boyardee® is a real brand owned by Conagra Brands, Inc.; Beefaroni Body Wash is not a real product. Not for human consumption. Not affiliated with, endorsed by, or in any way connected to NASCAR®, Tesla, Inc., the Bikini Fitness Championship, Conagra Brands, or any other entity referenced on this page. All product imagery is AI-generated for fictional promotional purposes. Do not eat the body wash. Do not eat any body wash.
+  </div>
+
+  <div style="text-align: center; margin-top: 2.5rem; padding-top: 1.5rem;">
+    <a href="https://colinkline.com" target="_blank" rel="noopener" style="display: inline-block; font-family: 'Alfa Slab One', serif; font-size: 0.75rem; letter-spacing: 0.3em; color: var(--cb-cream); opacity: 0.35; text-decoration: none; transition: opacity 0.2s;" onmouseover="this.style.opacity='0.7'" onmouseout="this.style.opacity='0.35'">
+      KLINEKRAFT
+    </a>
+  </div>
+</footer>
+
+<script>
+  // FAQ accordion
+  document.querySelectorAll('.faq-item').forEach(item => {
+    item.querySelector('.faq-q').addEventListener('click', () => {
+      const wasOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+      if (!wasOpen) item.classList.add('open');
+    });
+  });
+
+  // Open first FAQ by default
+  document.querySelector('.faq-item').classList.add('open');
+</script>
+
+</body>
+</html>
